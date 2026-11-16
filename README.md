@@ -26,43 +26,43 @@ Skills 是「文件夹 + SKILL.md」形式的指令包，Claude Code 等 agent �
 | 技能 | 来源 | ⭐ | 说明 |
 |------|------|----|------|
 | **pdf**（官方） | [anthropics/skills](https://github.com/anthropics/skills/tree/main/skills/pdf) | 官方 | PDF 读取、表单提取、文本抽取，Claude 官方文档技能 |
-| **graphify** | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 145k | 把代码库 + 文档 + SQL + PDF 变成可查询知识图谱 |
-| **book-to-skill** | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 37.4k | 把技术书 PDF 一键转成 Claude Code skill |
+| **graphify** | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 149k | 把代码库 + 文档 + SQL + PDF 变成可查询知识图谱 |
+| **book-to-skill** | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 38.1k | 把技术书 PDF 一键转成 Claude Code skill |
 | **Skill_Seekers** | [yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) | 15.3k | 文档站 / GitHub 仓库 / PDF → skill，含冲突检测 |
 
 ### 1.2 Word（docx）
 | 技能 | 来源 | ⭐ | 说明 |
 |------|------|----|------|
 | **docx**（官方） | [anthropics/skills](https://github.com/anthropics/skills/tree/main/skills/docx) | 官方 | .docx 创建与编辑，Claude 官方文档技能 |
-| **genoffice** | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 12k | 本地创建/编辑真实 .docx/.xlsx/.pptx，免费开源 |
-| **SoftwareCopyright-Skill** | [Fokkyp/SoftwareCopyright-Skill](https://github.com/Fokkyp/SoftwareCopyright-Skill) | 6.3k | 自动生成全套软著申请 .docx 材料（中文） |
+| **genoffice** | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 12.4k | 本地创建/编辑真实 .docx/.xlsx/.pptx，免费开源 |
+| **SoftwareCopyright-Skill** | [Fokkyp/SoftwareCopyright-Skill](https://github.com/Fokkyp/SoftwareCopyright-Skill) | 6.4k | 自动生成全套软著申请 .docx 材料（中文） |
 | **claude-office-skills** | [tfriedel/claude-office-skills](https://github.com/tfriedel/claude-office-skills) | 848 | PPTX/DOCX/XLSX/PDF 全套工作流 |
 
 ### 1.3 Excel（xlsx）
 | 技能 | 来源 | ⭐ | 说明 |
 |------|------|----|------|
 | **xlsx**（官方） | [anthropics/skills](https://github.com/anthropics/skills/tree/main/skills/xlsx) | 官方 | .xlsx 创建、公式、数据分析，Claude 官方文档技能 |
-| **genoffice** | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 12k | 本地创建/编辑 .xlsx（含公式） |
+| **genoffice** | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 12.4k | 本地创建/编辑 .xlsx（含公式） |
 | **claude-office-skills** | [tfriedel/claude-office-skills](https://github.com/tfriedel/claude-office-skills) | 848 | XLSX 工作流自动化 |
 
 ### 1.4 PPT（pptx）
 | 技能 | 来源 | ⭐ | 说明 |
 |------|------|----|------|
 | **pptx**（官方） | [anthropics/skills](https://github.com/anthropics/skills/tree/main/skills/pptx) | 官方 | .pptx 生成与编辑，Claude 官方文档技能 |
-| **dashi-ppt-skill** | [chuspeeism/dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill) | 10.5k | 多视觉主题、浏览器可编辑的演示，导出 HTML/PDF/PPTX |
-| **codex-ppt-skill** | [ningzimu/codex-ppt-skill](https://github.com/ningzimu/codex-ppt-skill) | 7.8k | 基于图片的 PowerPoint 生成 |
-| **GordenPPTSkill** | [GordenSun/GordenPPTSkill](https://github.com/GordenSun/GordenPPTSkill) | 4k | 17 套中文 PPTX 模板 + 非破坏性文字编辑 |
+| **dashi-ppt-skill** | [chuspeeism/dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill) | 10.7k | 多视觉主题、浏览器可编辑的演示，导出 HTML/PDF/PPTX |
+| **codex-ppt-skill** | [ningzimu/codex-ppt-skill](https://github.com/ningzimu/codex-ppt-skill) | 7.9k | 基于图片的 PowerPoint 生成 |
+| **GordenPPTSkill** | [GordenSun/GordenPPTSkill](https://github.com/GordenSun/GordenPPTSkill) | 4.1k | 17 套中文 PPTX 模板 + 非破坏性文字编辑 |
 
 ### 1.5 画图 · 流程图
 | 技能 | 来源 | ⭐ | 说明 |
 |------|------|----|------|
-| **drawio-skill** | [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) | 10.7k | 自然语言/代码 → 可编辑 draw.io 架构图（含 Mermaid/PPTX 导出） |
+| **drawio-skill** | [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) | 10.8k | 自然语言/代码 → 可编辑 draw.io 架构图（含 Mermaid/PPTX 导出） |
 | **architecture-diagram-generator** | [Cocoon-AI/architecture-diagram-generator](https://github.com/Cocoon-AI/architecture-diagram-generator) | 7.6k | 深色主题系统架构图，输出 HTML/SVG |
-| **excalidraw-diagram-skill** | [coleam00/excalidraw-diagram-skill](https://github.com/coleam00/excalidraw-diagram-skill) | 5.2k | 生成美观实用的 Excalidraw 图 |
+| **excalidraw-diagram-skill** | [coleam00/excalidraw-diagram-skill](https://github.com/coleam00/excalidraw-diagram-skill) | 5.3k | 生成美观实用的 Excalidraw 图 |
 | **axton-obsidian-visual-skills** | [axtonliu/axton-obsidian-visual-skills](https://github.com/axtonliu/axton-obsidian-visual-skills) | 3.7k | 文本 → Canvas / Excalidraw / Mermaid |
 | **Pretty-mermaid-skills** | [imxv/Pretty-mermaid-skills](https://github.com/imxv/Pretty-mermaid-skills) | 1.6k | Mermaid 图 → SVG / 终端 ASCII，15 主题 6 类图 |
-| **svg-diagram** | [bybit-exchange/svg-diagram](https://github.com/bybit-exchange/svg-diagram) | 664 | 架构/流程/时序/数据流图，手绘级 SVG |
-| **mermaid-skill** | [WH-2099/mermaid-skill](https://github.com/WH-2099/mermaid-skill) | 299 | 全类型 Mermaid 图生成 |
+| **svg-diagram** | [bybit-exchange/svg-diagram](https://github.com/bybit-exchange/svg-diagram) | 671 | 架构/流程/时序/数据流图，手绘级 SVG |
+| **mermaid-skill** | [WH-2099/mermaid-skill](https://github.com/WH-2099/mermaid-skill) | 300 | 全类型 Mermaid 图生成 |
 
 ---
 
@@ -73,7 +73,7 @@ Skills 是「文件夹 + SKILL.md」形式的指令包，Claude Code 等 agent �
 ### 2.1 芯片设计 · 验证 · 中后端
 | 技能 | 来源 | ⭐ | 说明 |
 |------|------|----|------|
-| **verilog-generator** | [Eriemon/verilog-generator](https://github.com/Eriemon/verilog-generator) | 331 | Verilog-2001 RTL 生成 + FPGA 设计流程 |
+| **verilog-generator** | [Eriemon/verilog-generator](https://github.com/Eriemon/verilog-generator) | 335 | Verilog-2001 RTL 生成 + FPGA 设计流程 |
 | **30-days-of-verilog** | [Akashtailor-exe/30-days-of-verilog](https://github.com/Akashtailor-exe/30-days-of-verilog) | 77 | 30 天 Verilog 数字电路练习（门级→FSM） |
 | **108-RTL-Projects** | [Abhishekvlsi/108-RTL-Projects](https://github.com/Abhishekvlsi/108-RTL-Projects) | 66 | 108 个 RTL 设计项目（简单电路→复杂系统） |
 | **RTL-ASS** | [liujianyu20021122/RTL-ASS](https://github.com/liujianyu20021122/RTL-ASS) | 55 | 开源工具链的 RTL 编码 + 验证技能 |
@@ -85,7 +85,7 @@ Skills 是「文件夹 + SKILL.md」形式的指令包，Claude Code 等 agent �
 ### 2.2 语言类（VHDL / Verilog / SV / UVM / Coverage / SVA / C / C++ / Python / Tcl / Makefile）
 | 技能 | 来源 | ⭐ | 说明 |
 |------|------|----|------|
-| **verilog-generator** | [Eriemon/verilog-generator](https://github.com/Eriemon/verilog-generator) | 331 | Verilog RTL |
+| **verilog-generator** | [Eriemon/verilog-generator](https://github.com/Eriemon/verilog-generator) | 335 | Verilog RTL |
 | **RTL-ASS** | [liujianyu20021122/RTL-ASS](https://github.com/liujianyu20021122/RTL-ASS) | 55 | Verilog / SystemVerilog |
 | **awesome-formal-verification-skill** | [gokeshenzhen/awesome-formal-verification-skill](https://github.com/gokeshenzhen/awesome-formal-verification-skill) | 37 | SVA / FPV 形式验证（JasperGold） |
 | **veriloga-skills** | [Arcadia-1/veriloga-skills](https://github.com/Arcadia-1/veriloga-skills) | 39 | Verilog-A（模拟建模） |
@@ -120,7 +120,7 @@ Skills 是「文件夹 + SKILL.md」形式的指令包，Claude Code 等 agent �
 ### 3.1 项目管理 · 进度 · 汇报
 | 技能 | 来源 | ⭐ | 说明 |
 |------|------|----|------|
-| **ccpm** | [automazeio/ccpm](https://github.com/automazeio/ccpm) | 8.4k | 项目管理 skill 系统：用 GitHub Issues + git worktree 并行执行 agent 任务 |
+| **ccpm** | [automazeio/ccpm](https://github.com/automazeio/ccpm) | 8.5k | 项目管理 skill 系统：用 GitHub Issues + git worktree 并行执行 agent 任务 |
 
 > 项目管理 / 进度 / 汇报方向的专用 skill 在 GitHub 上同样稀缺，`ccpm` 是当前最成熟的标杆。其余需求建议结合本地 `feishu-reader`（飞书文档/知识库）、`docx`/`xlsx`/`pptx`（周报/汇报材料）组合实现。
 
@@ -132,15 +132,15 @@ Skills 是「文件夹 + SKILL.md」形式的指令包，Claude Code 等 agent �
 
 | 技能 | 来源仓库 | ⭐ | 说明 |
 |------|----------|----|------|
-| **ui-ux-pro-max-skill** | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 147k | UI/UX 设计智能（风格/配色/字体/图表本地检索库） |
-| **agent-skills** | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 114k | 生产级 AI 编码代理工程技能集（25 子技能） |
-| **planning-with-files** | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | 28k | 持久化文件式规划（Manus 风格） |
-| **agent-skills-for-context-engineering** | [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) | 18.3k | 上下文工程 / 多智能体架构（17 子技能） |
-| **obsidian-skills** | [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) | 51.2k | Obsidian 笔记 / 知识库（6 子技能） |
-| **scientific-agent-skills** | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 56.6k | 科研技能库（生物/化学/医学，166 子技能） |
-| **marketingskills** | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 59.3k | 营销技能集（CRO/文案/SEO/增长，50 子技能） |
+| **ui-ux-pro-max-skill** | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 150k | UI/UX 设计智能（风格/配色/字体/图表本地检索库） |
+| **agent-skills** | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 118k | 生产级 AI 编码代理工程技能集（25 子技能） |
+| **planning-with-files** | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | 28.1k | 持久化文件式规划（Manus 风格） |
+| **agent-skills-for-context-engineering** | [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) | 18.4k | 上下文工程 / 多智能体架构（17 子技能） |
+| **obsidian-skills** | [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) | 52.9k | Obsidian 笔记 / 知识库（6 子技能） |
+| **scientific-agent-skills** | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 57.4k | 科研技能库（生物/化学/医学，166 子技能） |
+| **marketingskills** | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 60.7k | 营销技能集（CRO/文案/SEO/增长，50 子技能） |
 | **dev-browser** | [SawyerHood/dev-browser](https://github.com/SawyerHood/dev-browser) | 6.7k | 浏览器自动化 |
-| **humanizer** | [blader/humanizer](https://github.com/blader/humanizer) | 66.9k | 去除 AI 生成痕迹 |
+| **humanizer** | [blader/humanizer](https://github.com/blader/humanizer) | 69.7k | 去除 AI 生成痕迹 |
 
 > 详见 [`04-superpowers/README.md`](./04-superpowers/README.md)（含子技能清单与安装命令）。
 

@@ -7,7 +7,7 @@
 ## 3.1 项目管理 · 进度 · 汇报
 | 技能 | 来源 | ⭐ | 说明 |
 |------|------|----|------|
-| **ccpm** | [automazeio/ccpm](https://github.com/automazeio/ccpm) | 8.4k | 项目管理 skill 系统：用 GitHub Issues + git worktree 并行执行 agent 任务 |
+| **ccpm** | [automazeio/ccpm](https://github.com/automazeio/ccpm) | 8.5k | 项目管理 skill 系统：用 GitHub Issues + git worktree 并行执行 agent 任务 |
 
 ## 组合方案（汇报 / 周报 / 进度）
 
